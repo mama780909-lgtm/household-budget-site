@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Household Budget Book — the Miller family's money, month by month</title>
+  <meta name="description" content="A household budget book: record income and spending, watch category budgets, and see what is left over each month. Works offline, saves in your browser.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">▦</span>
+        <span class="brand-text">
+          <span class="brand-name">Household Budget Book</span>
+          <span class="brand-sub">The Miller family · money in, money out, what's left</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Budget book sections">
+        <a class="nav-link" href="#/">Dashboard</a>
+        <a class="nav-link" href="#/transactions">Transactions</a>
+        <a class="nav-link" href="#/budgets">Budgets</a>
+        <a class="nav-link" href="#/insights">Insights</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="month-bar">
+    <button id="month-prev" class="month-btn" aria-label="Previous month">←</button>
+    <div class="month-current">
+      <span id="month-label">This month</span>
+      <button id="month-today" class="month-today">Back to this month</button>
+    </div>
+    <button id="month-next" class="month-btn" aria-label="Next month">→</button>
+  </div>
+
+  <main id="view" class="view"></main>
+
+  <footer class="site-footer">
+    <p>
+      Every figure on this page is the household's own book: entries and budget caps are saved in this
+      browser (localStorage), nothing is sent anywhere, and the book works with the network unplugged.
+      Add a salary, a rent payment or a grocery run on the Transactions page and every total, chart and
+      budget bar follows.
+    </p>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
